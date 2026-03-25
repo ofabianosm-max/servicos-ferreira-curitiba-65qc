@@ -1,0 +1,13 @@
+{
+  "sectionTitle": "O que dizem nossos clientes",
+  "items": [
+    {
+      "name": "Cliente Satisfeito",
+      "role": "Cliente",
+      "text": "Excelente atendimento e resultados!",
+      "rating": 5
+    }
+  ],
+  "variant": "grid",
+  "background": "gray"
+}

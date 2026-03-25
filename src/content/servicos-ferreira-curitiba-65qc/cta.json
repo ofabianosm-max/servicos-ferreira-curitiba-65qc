@@ -1,0 +1,10 @@
+{
+  "title": "Pronto para começar?",
+  "description": "Entre em contato e agende sua avaliação gratuita.",
+  "primaryCta": {
+    "label": "Agendar",
+    "href": "https://wa.me/551999990000"
+  },
+  "variant": "gradient",
+  "background": "brand"
+}

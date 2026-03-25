@@ -1,0 +1,26 @@
+{
+  "name": "astro-landing-boilerplate",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "activate-client": "node scripts/activate-client.mjs",
+    "delete-client": "node scripts/delete-client.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "@tailwindcss/vite": "^4.2.2",
+    "astro": "^5.3.0",
+    "inquirer": "^9.2.0",
+    "starwind": "^1.16.2",
+    "tailwindcss": "^4.2.2",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "typescript": "^5.7.3"
+  }
+}

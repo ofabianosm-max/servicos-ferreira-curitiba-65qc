@@ -1,0 +1,15 @@
+{
+  "sectionTitle": "Perguntas Frequentes",
+  "items": [
+    {
+      "question": "Vocês atendemconvênio?",
+      "answer": "Sim, trabalhamos com diversos convênios. Consulte-nos."
+    },
+    {
+      "question": "Como agendar?",
+      "answer": "Entre em contato pelo WhatsApp ou email."
+    }
+  ],
+  "variant": "accordion",
+  "background": "white"
+}

@@ -1,0 +1,21 @@
+{
+  "sectionTitle": "Nossos Serviços",
+  "sectionSubtitle": "Oferecemos soluções completas para suas necessidades.",
+  "items": [
+    {
+      "name": "Consultoria",
+      "description": "Atendimento personalizado para suas necessidades.",
+      "icon": "star",
+      "price": "Sob consulta",
+      "highlight": true
+    },
+    {
+      "name": "Assessoria",
+      "description": "Acompanhamento completo do seu caso.",
+      "icon": "shield",
+      "highlight": false
+    }
+  ],
+  "variant": "cards",
+  "background": "gray"
+}

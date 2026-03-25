@@ -1,0 +1,22 @@
+{
+  "sectionTitle": "Por que nos escolher?",
+  "items": [
+    {
+      "icon": "star",
+      "title": "Profissionais Qualificados",
+      "description": "Equipe experiente e dedicada."
+    },
+    {
+      "icon": "shield",
+      "title": "Atendimento Personalizado",
+      "description": "Cada cliente é único para nós."
+    },
+    {
+      "icon": "heart",
+      "title": "Resultados Comprovados",
+      "description": "Milhares de clientes satisfeitos."
+    }
+  ],
+  "variant": "icons",
+  "background": "white"
+}

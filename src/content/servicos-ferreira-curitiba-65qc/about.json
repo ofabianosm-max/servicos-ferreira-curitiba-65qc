@@ -1,0 +1,17 @@
+{
+  "variant": "professional",
+  "title": "Sobre ${data.clientName}",
+  "description": "Somos uma empresa dedicada a oferecer soluções de qualidade.",
+  "image": "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800&q=80",
+  "stats": [
+    {
+      "label": "Anos de experiência",
+      "value": "10+"
+    },
+    {
+      "label": "Clientes atendidos",
+      "value": "1000+"
+    }
+  ],
+  "background": "white"
+}
